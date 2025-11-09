@@ -1,0 +1,77 @@
+@import './colors.scss';
+
+$font-family: 'Open Sans', sans-serif;
+
+$font-regular: 400;
+$font-semibold: 600;
+$font-bold: 700;
+
+$line-height-130: 130%;
+$line-height-150: 150%;
+
+body {
+  font-family: $font-family;
+  font-weight: $font-regular;
+  font-size: 16px;
+  line-height: $line-height-150;
+  color: $neutral-darkest;
+  margin: 0;
+}
+
+h1 {
+  font-size: 3.5rem;
+  line-height: $line-height-130;
+  font-weight: $font-bold;
+  text-align: left;
+  margin: 0;
+}
+
+h2 {
+  font-size: 2.25rem;
+  line-height: $line-height-130;
+  font-weight: $font-bold;
+  text-align: left;
+  margin: 0;
+}
+
+h3 {
+  font-size: 1.25rem;
+  line-height: $line-height-130;
+  font-weight: $font-bold;
+  text-align: left;
+  margin: 0;
+}
+
+p {
+  text-align: left;
+  margin: 0;
+}
+
+.body-large {
+  font-size: 1rem;
+  line-height: $line-height-150;
+  font-weight: $font-regular;
+  text-align: left;
+  margin: 0;
+
+  &.semibold {
+    font-weight: $font-semibold;
+    margin: 0;
+  }
+}
+
+.body-small {
+  font-size: 0.875rem;
+  line-height: $line-height-150;
+  font-weight: $font-regular;
+  text-align: left;
+  margin: 0;
+}
+
+.caption {
+  font-size: 0.75rem;
+  line-height: $line-height-130;
+  font-weight: $font-regular;
+  text-align: left;
+  margin: 0;
+}

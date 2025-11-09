@@ -1,0 +1,87 @@
+@import '../../styles/sass/colors.scss';
+@import '../../styles/sass/typography.scss';
+
+.returnButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid $secondary-medium;
+  width: fit-content;
+  padding: 3px 12px;
+  border-radius: 42px;
+  color: $secondary-medium;
+  background: $neutral-lightest;
+  font-weight: $font-semibold;
+  stroke-width: 1px;
+  font-size: 12px;
+  line-height: auto;
+  gap: 4px;
+
+  &::before {
+    content: url('data:image/svg+xml,<svg width="20" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="%23D31450" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+    width: 18px;
+    height: 20px;
+  }
+
+  &:hover {
+    color: $secondary-dark;
+    border: 1px solid $secondary-dark;
+
+    &::before {
+      content: url('data:image/svg+xml,<svg width="20" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="%238C1038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+    }
+  }
+}
+
+.dividerPost {
+  border-bottom: 2px solid $neutral-light;
+  margin-bottom: 32px;
+}
+
+article.post {
+  padding-bottom: 32px;
+
+  .postAuthor {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .postImage {
+    border-radius: 16px;
+  }
+
+  .postAuthorInfo {
+    .postAuthorName {
+      span {
+        font-weight: $font-bold;
+      }
+    }
+    .postDate {
+      color: $neutral-extra-dark;
+    }
+  }
+}
+  .lastArticles {
+    & > h3 {
+      margin-bottom: 32px;
+    }
+  }
+
+@media screen and (min-width: 1024px) {
+  .lastArticles .lastArticlesGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .eachPostDesktop {
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
+    gap: 16px;
+
+    .returnButton {
+      height: fit-content;
+    }
+  }
+}

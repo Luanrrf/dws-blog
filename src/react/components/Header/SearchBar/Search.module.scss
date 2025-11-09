@@ -1,0 +1,146 @@
+@import '../../../../styles/sass/colors.scss';
+@import '../../../../styles/sass/typography.scss';
+
+.searchIcon {
+  min-width: 40px;
+  height: 40px;
+  background: $primary-light;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.searchIcon svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.searchBarFull {
+  position: absolute;
+  width: 100%;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+
+  .closeButton {
+    background: url('data:image/svg+xml,<svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+    width: 16px;
+    height: 16px;
+  }
+
+  .searchBar {
+    display: flex;
+    max-width: calc(100% - 48px);
+    padding-inline: 8px;
+    margin: 10px auto;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid $accent-1-medium;
+    border-radius: 42px;
+
+    .inputSearch {
+      padding: 8px;
+      border-radius: 42px;
+      border: none;
+      outline: none;
+      width: calc(100% - 40px);
+      background: none;
+    }
+  }
+
+  .eraseButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $neutral-dark;
+  }
+}
+
+.searchBarModal {
+  position: fixed;
+  top: 76px;
+  left: 0;
+  width: 100%;
+  height: calc(100% - 76px);
+  background: white;
+  z-index: 2;
+  display: flex;
+  padding: 0;
+
+  .searchBarModalContainer {
+    position: relative;
+    width: 100%;
+
+    .searchBarModalContent {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+      z-index: 3;
+
+      button {
+        padding: 0;
+        width: 100%;
+        padding: 12px 0 12px 8px;
+        border-radius: 16px;
+        text-align: left;
+
+        &.clicked {
+          font-weight: $font-semibold;
+          background: rgba($accent-1-light, 0.05);
+          color: $accent-1-dark;
+          border: 1px solid $accent-1-dark;
+        }
+      }
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 2;
+    }
+  }
+}
+
+.searchBarFullDesktop {
+  min-height: 56px;
+  display: flex;
+  border: 1px solid $neutral-extra-light;
+  border-radius: 42px;
+  background: $neutral-lightest;
+  max-width: 314px;
+  width: 100%;
+
+  &:hover,
+  &:has(.inputSearchDesktop:focus) {
+    border-color: $accent-1-medium;
+  }
+
+  .searchBarDesktop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 8px 8px 16px;
+    width: 100%;
+
+    .inputSearchDesktop {
+      width: 100%;
+      height: 100%;
+      border: none;
+      background: none;
+      outline: none;
+    }
+
+    .searchIcon {
+      color: $neutral-extra-dark;
+    }
+  }
+}

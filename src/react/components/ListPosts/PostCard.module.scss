@@ -1,0 +1,75 @@
+@import '../../../styles/sass/colors.scss';
+
+.postCard {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: $neutral-darkest;
+  border-radius: 16px;
+  max-width: 314px;
+  margin: 0 auto 16px;
+  background: $neutral-extra-light;
+  border: 1px solid $neutral-light;
+
+  img {
+    border-radius: 16px 16px 0 0;
+    aspect-ratio: 314/196;
+    object-fit: cover;
+  }
+
+  .postLegend {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 19px;
+
+    .separator {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+
+  .postTitle {
+    min-height: 54px;
+    display: flex;
+    align-items: center;
+  }
+
+  .postContent {
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+
+    span {
+      text-overflow: ellipsis;
+      overflow: hidden;
+      display: -webkit-box;
+      line-clamp: 2;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+    }
+  }
+
+  .categories {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 32px;
+
+    button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 12px;
+      border-radius: 42px;
+      background: $neutral-light;
+    }
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .postCard {
+    max-width: 100%;
+  }
+}

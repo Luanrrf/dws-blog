@@ -1,0 +1,65 @@
+body {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  color: #202122;
+  margin: 0;
+}
+
+h1 {
+  font-size: 3.5rem;
+  line-height: 130%;
+  font-weight: 700;
+  text-align: left;
+  margin: 0;
+}
+
+h2 {
+  font-size: 2.25rem;
+  line-height: 130%;
+  font-weight: 700;
+  text-align: left;
+  margin: 0;
+}
+
+h3 {
+  font-size: 1.25rem;
+  line-height: 130%;
+  font-weight: 700;
+  text-align: left;
+  margin: 0;
+}
+
+p {
+  text-align: left;
+  margin: 0;
+}
+
+.body-large {
+  font-size: 1rem;
+  line-height: 150%;
+  font-weight: 400;
+  text-align: left;
+  margin: 0;
+}
+.body-large.semibold {
+  font-weight: 600;
+  margin: 0;
+}
+
+.body-small {
+  font-size: 0.875rem;
+  line-height: 150%;
+  font-weight: 400;
+  text-align: left;
+  margin: 0;
+}
+
+.caption {
+  font-size: 0.75rem;
+  line-height: 130%;
+  font-weight: 400;
+  text-align: left;
+  margin: 0;
+}

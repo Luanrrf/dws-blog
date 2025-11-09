@@ -1,0 +1,135 @@
+body {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  color: #202122;
+  margin: 0;
+}
+
+h1 {
+  font-size: 3.5rem;
+  line-height: 130%;
+  font-weight: 700;
+  text-align: left;
+  margin: 0;
+}
+
+h2 {
+  font-size: 2.25rem;
+  line-height: 130%;
+  font-weight: 700;
+  text-align: left;
+  margin: 0;
+}
+
+h3 {
+  font-size: 1.25rem;
+  line-height: 130%;
+  font-weight: 700;
+  text-align: left;
+  margin: 0;
+}
+
+p {
+  text-align: left;
+  margin: 0;
+}
+
+.body-large {
+  font-size: 1rem;
+  line-height: 150%;
+  font-weight: 400;
+  text-align: left;
+  margin: 0;
+}
+.body-large.semibold {
+  font-weight: 600;
+  margin: 0;
+}
+
+.body-small {
+  font-size: 0.875rem;
+  line-height: 150%;
+  font-weight: 400;
+  text-align: left;
+  margin: 0;
+}
+
+.caption {
+  font-size: 0.75rem;
+  line-height: 130%;
+  font-weight: 400;
+  text-align: left;
+  margin: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  background: none;
+  border: none;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 76px);
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.container {
+  padding: 16px;
+}
+
+.desktopContainer {
+  padding: 16px 56px;
+  max-width: 1920px;
+}
+
+.mb-8 {
+  margin-bottom: 8px;
+}
+
+.mb-16 {
+  margin-bottom: 16px;
+}
+
+.relative {
+  position: relative;
+}
+
+.arrow {
+  width: 24px;
+  height: 24px;
+}
+
+.down-arrow {
+  content: url('data:image/svg+xml,<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 9L12 15L18 9" stroke="%23D31450" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+}
+
+.up-arrow {
+  content: url('data:image/svg+xml,<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18 15L12 9L6 15" stroke="%23D31450" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+}
